@@ -1,5 +1,3 @@
-# XenonAOT
-Clean-room Ahead-of-Time (AOT) PowerPC (Xenon) to ARM64 ELF binary lifter &amp; offline shader/asset baker.
 <div align="center">
   <img width="180" height="180" alt="XenonAOT Logo" src="https://github.com/user-attachments/assets/0b2e4026-ff1b-427e-9e11-2dcddeb7a541" />
   <p><em><strong>"Rethinking Binary Translation — Built From Scratch for Pure Native Speed."</strong></em></p>
